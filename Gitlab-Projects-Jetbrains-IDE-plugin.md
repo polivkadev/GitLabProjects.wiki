@@ -65,7 +65,7 @@ To list all the current Merge Requests. Do
 ![List Merge Requests Dialog](https://github.com/PavlikPolivka/GitLabProjects/blob/master/docs/listMerge.png?raw=true)
 
 ### Code review
-You can do a code review on each merge request by clicking the Code Review button.
+You can do a code review on each merge request by clicking the **Code Review** button.
 
 ![Code Review Dialog](https://github.com/PavlikPolivka/GitLabProjects/blob/master/docs/codeReview.png?raw=true)
 
