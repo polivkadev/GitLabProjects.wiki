@@ -18,6 +18,7 @@ Example:
 - Repo Server: gitlab.com (fill this if your UI is running on different URL than your repos are checkout from, otherwise leave empty)
 - Acess Token: You gitlab access token (needs REST API access)
 - Checkout method, if you prefer to checkout projects over SSH or HTTPS
+- Default remove branch on merge: should the branch be deleted when merged via code review tool
 # Sharing a project
 # Cloning a project
 # Merge requests
