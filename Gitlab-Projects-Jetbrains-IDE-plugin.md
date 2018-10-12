@@ -8,7 +8,7 @@ To open settings dialog go to
 
 **File -> Settings -> Version Control -> GitLab**
 
---settings.png
+![Settings Dialog](https://github.com/PavlikPolivka/GitLabProjects/blob/master/docs/settings.png?raw=true)
 
 Click Add New GitLab Server
 
