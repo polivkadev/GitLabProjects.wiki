@@ -59,7 +59,7 @@ Fill the info. Assignee is filled by the current project members.
 ## Listing merge requests
 To list all the current Merge Requests. Do
 
-VCS -> Git -> GitLab -> List Merge Requests
+**VCS -> Git -> GitLab -> List Merge Requests**
 
 -- listMerge.png
 
