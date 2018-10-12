@@ -5,9 +5,13 @@ To set the plugin up you need to add info about your gitlab server and token wit
 ## Settings Dialog
 To open settings dialog go to
 File -> Settings -> Version Control -> GitLab
+
 --settings.png
+
 Click Add New GitLab Server
+
 --addServer.png
+
 Add info about your server.
 Example:
 - UI Server: https://gitlab.com/ (needs to be with correct protocol)
