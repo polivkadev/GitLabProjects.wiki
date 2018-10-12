@@ -1,1 +1,21 @@
-Welcome to the GitLabProjects wiki!
+This plugin is adding GitLab support to your favorite Jetbrains IDE.
+
+# Settings
+To set the plugin up you need to add info about your gitlab server and token with access to the api.
+## Settings Dialog
+To open settings dialog go to
+File -> Settings -> Version Control -> GitLab
+--settings.png
+Click Add New GitLab Server
+--addServer.png
+Add info about your server.
+Example:
+- UI Server: https://gitlab.com/ (needs to be with correct protocol)
+- Repo Server: gitlab.com (fill this if your UI is running on different URL than your repos are checkout from, otherwise leave empty)
+- Acess Token: You gitlab access token (needs REST API access)
+- Checkout method, if you prefer to checkout projects over SSH or HTTPS
+# Sharing a project
+# Cloning a project
+# Merge requests
+## Creating merge request
+## Listing merge requests
