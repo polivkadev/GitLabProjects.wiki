@@ -29,6 +29,13 @@ VCS -> Import into version control -> Share on Gitlab
 Add info about your project.
 
 # Cloning a project
+It also provides an autocompleter for your gilab projects into IDE git checkout dialog. 
+Do
+VCS -> Checkout from Version Control -> Git
+Start typing and it dialog will offer you list of your GitLab projects.
+
+--clone.png
+
 # Merge requests
 ## Creating merge request
 ## Listing merge requests
