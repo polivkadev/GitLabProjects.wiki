@@ -20,6 +20,14 @@ Example:
 - Checkout method, if you prefer to checkout projects over SSH or HTTPS
 - Default remove branch on merge: should the branch be deleted when merged via code review tool
 # Sharing a project
+This plugin allows you to share your new projects into your GitLab instance.
+Use
+VCS -> Import into version control -> Share on Gitlab
+
+--share.png
+
+Add info about your project.
+
 # Cloning a project
 # Merge requests
 ## Creating merge request
